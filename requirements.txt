@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+mysql-connector-python
+librosa
+torch
+transformers
+pandas
+streamlit
+matplotlib
