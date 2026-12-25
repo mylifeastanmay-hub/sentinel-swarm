@@ -1,0 +1,13 @@
+# Sentinel Swarm Web Console — Build Progress
+
+- [2026-12-25] Audited repo `mylifeastanmay-hub/sentinel-swarm` (branch `main`, HEAD `b830d8b`). Verified `.pte`/`.ptl` model binaries intact.
+- [2026-12-25] Hardened `api_server.py` (FastAPI `CORSMiddleware`, `/health` probe, explicit `try/finally` cursor & connection closing, env-gated MySQL with clean SQLite fallback).
+- [2026-12-25] Updated `.gitignore` to ignore `node_modules/`, `dist/`, `.vercel/`, `*.db`, `__pycache__/`, `.env*`.
+- [2026-12-25] Verified Python syntax: `C:\Users\mylif\venv\Scripts\python.exe -m py_compile api_server.py orchestrator.py audio_classifier.py` -> exit 0.
+- [2026-12-25] Built `web/` (Vite 6 + React 18 + TypeScript + Tailwind CSS v3.4) with Developer Tool dark design system (`#0D0D0D`, `#141414`, `#00FF87`, `#FF4365`, `#F59E0B`, `JetBrains Mono` + `Inter`).
+- [2026-12-25] Fixed false-positive highlight bug on legitimate bank notifications (`"Never share your OTP"` and standalone currency amounts) using negative lookbehind and non-amount threat gating.
+- [2026-12-25] Verified all 5 scam presets empirically via Node + esbuild (`digital-arrest-cbi:100`, `hinglish-kyc-apk:100`, `fake-customs-parcel:100`, `otp-hijack-hinglish:100`, `legit-bank-control:0`, `edge-suspicious:35`).
+- [2026-12-25] Type-check & production build passed (`TSC_EXIT=0`, `BUILD_EXIT=0`, `dist/assets/index-pN4PmBqe.js 222.82 kB`).
+- [2026-12-25] CodeRabbit CLI returned free-tier rate limit (3/3 used); manual security & correctness audit passed (XSS-safe React rendering, CSV formula sanitization, AudioContext cleanup, mic feedback guard, CORS + DB try/finally hardening).
+- [2026-12-25] Deployed `web/` to Vercel production: `https://sentinel-swarm-app.vercel.app` (HTTP 200, `X-Frame-Options: DENY`).
+- [2026-12-25] Updated `README.md` with live production URL, web console docs, and accurate file structure. Ready to commit & push.

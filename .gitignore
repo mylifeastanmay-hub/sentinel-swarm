@@ -4,4 +4,15 @@ __pycache__/
 venv/
 .venv/
 threat_logs.db
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
 *.log
+node_modules/
+dist/
+.vercel/
+.env
+.env.local
+.env.*.local
+
